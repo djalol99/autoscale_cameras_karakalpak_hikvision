@@ -1,0 +1,1 @@
+C:\Users\Operator\AppData\Local\Programs\Python\Python38\Scripts\pipenv.exe run --python C:\Users\Operator\AppData\Local\Programs\Python\Python38\python.exe C:\Users\Operator\.virtualenvs\autoscale_cameras-issC96LP\Scripts\python.exe D:\projects\autoscale_cameras\camera2\camera_miniserver.py
